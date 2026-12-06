@@ -39,7 +39,7 @@ completely by using skins.
 
 %prep
 %setup -q -n gDeskCal-%{version}
-%patch0 -p0
+%patch 0 -p0
 
 %build
 %configure2_5x
